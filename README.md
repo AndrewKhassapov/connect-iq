@@ -133,6 +133,9 @@ Display resources
 [Garmin square watchhands analogue watchface. Squares instead of arrows. By Cutwell](https://github.com/Cutwell/garmin-square-watchhands-watchface)<br/>
 <img src="https://github.com/AndrewKhassapov/connect-iq/assets/53222142/8e2e4132-26d5-4e66-9b68-bda5d48fbc4d" height="200"><br/>
 
+[Phosphore by Norulab. Compare a vector clock on Venu 4 with a compact layout on Instinct 2S.](https://github.com/Norulab/phosphore-connect-iq#compare-two-displays)<br/>
+<img src="https://norulab.com/garmin-watch-faces/assets/phosphore.webp" alt="Phosphore production preview on two AMOLED watches" height="200"><br/>
+
 <br/>
   
 7.2. Garmin Official
